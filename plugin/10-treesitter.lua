@@ -10,7 +10,12 @@ require("nvim-treesitter").install({
 	"c",
 	"cpp",
 	"doxygen",
+	"java",
+	"javascript",
+	"markdown",
 	"nix",
+	"python",
+	"typescript",
 })
 
 -- Run treesitter for every file

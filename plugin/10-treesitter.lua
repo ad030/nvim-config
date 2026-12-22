@@ -15,6 +15,7 @@ require("nvim-treesitter").install({
 	"markdown",
 	"nix",
 	"python",
+	"tex",
 	"typescript",
 })
 
